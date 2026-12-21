@@ -161,7 +161,7 @@ body.home-page .nav-sublink {
       text-align: center;
       font-size: 16px;
       font-weight: 400;
-      color: #a5acbb;
+      color: #fff;
       margin: 0;
       transition: color 0.2s;
     }
@@ -755,7 +755,7 @@ body.case-page .nav-sublinks {
     }
 body.case-page .nav-sublink {
       text-align: center;
-      color: #a5acbb;
+      color: #fff;
       font-size: 1rem;
       font-weight: 400;
       letter-spacing: 0;
@@ -889,7 +889,7 @@ body.case-page .site-nav-overlay .nav-sublinks {
       align-self: flex-start;
       margin: 0;
       padding: 4px 12px;
-      color: #b8d0d4;
+      color: #fff;
       font-size: clamp(0.8rem, 1.25vw, 1rem);
       line-height: 1.4;
       text-align: left;
