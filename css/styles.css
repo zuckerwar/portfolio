@@ -918,6 +918,20 @@ body.case-page .site-nav-overlay .nav-sublink:focus-visible {
       opacity: 1;
       transform: translateY(0);
     }
+.site-nav-overlay.closing .nav-sublink {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0s;
+    }
+.site-nav-overlay.closing .nav-category {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0s;
+    }
+body.home-page .site-nav-overlay.closing .nav-content,
+body.case-page .site-nav-overlay.closing .nav-content {
+      transform: translateY(0);
+    }
 .site-nav-overlay.active .nav-sublink:nth-child(1) { transition-delay: 0.12s; }
 .site-nav-overlay.active .nav-sublink:nth-child(2) { transition-delay: 0.16s; }
 .site-nav-overlay.active .nav-sublink:nth-child(3) { transition-delay: 0.2s; }
