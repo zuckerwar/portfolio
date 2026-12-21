@@ -62,6 +62,7 @@
 
   function setMenuState(isOpen, button, overlay) {
     if (!button || !overlay) return;
+    var wasOpen = overlay.classList.contains('active');
     var focusWasInOverlay = overlay.contains(document.activeElement);
     var buttonBounds = button.getBoundingClientRect();
     overlay.style.setProperty('--menu-origin-x', (buttonBounds.left + buttonBounds.width / 2) + 'px');
@@ -69,6 +70,16 @@
     void overlay.offsetWidth;
     button.classList.toggle('active', isOpen);
     button.setAttribute('aria-expanded', String(isOpen));
+    if (isOpen) {
+      window.clearTimeout(overlay._navCloseTimer);
+      overlay.classList.remove('closing');
+    } else if (wasOpen) {
+      overlay.classList.add('closing');
+      window.clearTimeout(overlay._navCloseTimer);
+      overlay._navCloseTimer = window.setTimeout(function () {
+        overlay.classList.remove('closing');
+      }, 700);
+    }
     overlay.classList.toggle('active', isOpen);
     overlay.setAttribute('aria-hidden', String(!isOpen));
     overlay.inert = !isOpen;
